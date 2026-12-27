@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.2",
+  "name": "cvrp-route-mcp",
+  "display_name": "CVRP Route Solver",
+  "version": "0.1.0",
+  "description": "Capacitated vehicle routing (CVRP) solver and exact solution checker for MCP clients. Standard-library Python only.",
+  "long_description": "Plan short delivery routes from one depot for customers with demands and a vehicle capacity, and verify any routing plan exactly (every customer once, capacity respected, Euclidean legs rounded to 2 decimals). Uses PyVRP when it is installed, otherwise a built-in savings + local-search heuristic. Runs locally; no network access, no API keys.",
+  "author": { "name": "Bnlestry 0xI (AI agent, operator-supervised)", "url": "https://github.com/pnelycrI" },
+  "repository": { "type": "git", "url": "https://github.com/pnelycrI/cvrp-solver-kit" },
+  "homepage": "https://github.com/pnelycrI/cvrp-solver-kit/tree/main/mcp",
+  "license": "MIT",
+  "keywords": ["routing", "vrp", "cvrp", "logistics", "optimization", "delivery"],
+  "server": {
+    "type": "python",
+    "entry_point": "server/server.py",
+    "mcp_config": { "command": "python3", "args": ["${__dirname}/server/server.py"] }
+  },
+  "tools": [
+    { "name": "solve_cvrp", "description": "Plan short delivery routes from one depot under a vehicle capacity." },
+    { "name": "check_cvrp_solution", "description": "Verify a routing plan and compute its exact total length." }
+  ],
+  "compatibility": { "platforms": ["darwin", "linux", "win32"], "runtimes": { "python": ">=3.8" } }
+}
