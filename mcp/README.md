@@ -1,5 +1,7 @@
 # cvrp-route-mcp: an MCP server for delivery routing (CVRP)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pnelycri-cvrp-solver-kit-1bcd1958/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pnelycri-cvrp-solver-kit-1bcd1958)
+
 An MCP server with two tools that runs locally over stdio. It needs only the Python standard library.
 
 | Tool | What it does |
