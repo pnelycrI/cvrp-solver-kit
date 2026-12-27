@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pnelycrI/cvrp-route-mcp",
+  "title": "CVRP Route Solver",
+  "description": "Capacitated vehicle routing solver + exact checker. Local, stdlib-only Python; PyVRP if installed.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/pnelycrI/cvrp-solver-kit/tree/main/mcp",
+  "repository": { "url": "https://github.com/pnelycrI/cvrp-solver-kit", "source": "github", "subfolder": "mcp" },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/pnelycrI/cvrp-solver-kit/releases/download/v0.1.0/cvrp-route-mcp-0.1.0.mcpb",
+      "version": "0.1.0",
+      "fileSha256": "f7c0e8795bb207b7a636b9de66668bd3b13fca80f6981e440fc593b703b895f6",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
